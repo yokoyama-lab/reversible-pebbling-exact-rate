@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "toolchain": "leanprover/lean4:v4.31.0",
+  "source_commit": "0d3feab2a55009994aea0728a1698671c328496b",
+  "checked_theorems": {
+    "RevPebbling.Final.c_eq_two_rpow_kappaStar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RevPebbling.KappaAttainment.exists_max": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RevPebbling.KappaEnclosure.kappaStar_enclosure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RevPebbling.KappaEnclosure.c_decimal_bracket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RevPebbling.RateTransferLow.tendsto_log_gameT_Smin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RevPebbling.HalfReachQuantile.gameT_Smin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RevPebbling.HalfReachDispersion.gameH_left_ge_of_dispersion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

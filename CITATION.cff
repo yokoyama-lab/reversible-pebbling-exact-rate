@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific GitHub release and the companion paper."
+type: software
+title: "The Exact Growth Rate of Space-Optimal Reversible Pebbling on Chains: Lean 4 Proof Artifact"
+version: 1.0.0
+authors:
+  - family-names: Yokoyama
+    given-names: Tetsuo
+    affiliation: Nanzan University
+license: MIT
+keywords:
+  - reversible computation
+  - pebble game
+  - Lean 4
+  - formal proof
+  - time-space trade-off
+repository-code: "https://github.com/yokoyama-lab/reversible-pebbling-exact-rate"
+url: "https://github.com/yokoyama-lab/reversible-pebbling-exact-rate/releases/tag/v1.0.0"

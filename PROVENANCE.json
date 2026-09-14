@@ -1,0 +1,428 @@
+{
+  "source_commit": "0d3feab2a55009994aea0728a1698671c328496b",
+  "artifact_version": "1.0.0",
+  "entry_modules": [
+    "RevPebbling.KappaEnclosure",
+    "RevPebbling.RateTransferLow",
+    "RevPebbling.HalfReachDispersion"
+  ],
+  "transformation": "Transitive project import closure; comments removed; blank lines normalized. Dedicated root module and publication documentation added. Upstream package version and dependency lock retained.",
+  "modules": {
+    "RevPebbling/AnchorCertify.lean": {
+      "source_sha256": "40bf53b0795b8dd8cdb14f14d405542403788b67495a1b5fb3e0d79e6246656b",
+      "export_sha256": "8463bc9f5f872c2389c993434e895f78ad2a878f88c955b28dbf2167d2d96d8a"
+    },
+    "RevPebbling/AnchorDP.lean": {
+      "source_sha256": "782df7f9944c51738ae7d2f2a0e38d01a3ebf448a97bfd448c54e8b72440ab03",
+      "export_sha256": "bd62ef407064f7fa82b9df3cceb6f6d1082a598075f4296523c35312f06ec3f6"
+    },
+    "RevPebbling/AnchorGrid.lean": {
+      "source_sha256": "832b0cb70c58a2945e16341a2d69f31b57beb91f6fe89687217e45eee35d4fd7",
+      "export_sha256": "df38910e6bb6a1d0bbdeb9db24ab789a8960b759b55c5dd0b80d81b7c1a68cc8"
+    },
+    "RevPebbling/AnchorGrowth.lean": {
+      "source_sha256": "e11ee45a273578abf64104a942894103147c7528e1e985cdadb819c739eff9b2",
+      "export_sha256": "6566dfe2b4d610f29b2f7ede060062199174329ab97ccabe534d7ff3eaeeec2b"
+    },
+    "RevPebbling/AnchorPacked.lean": {
+      "source_sha256": "5cf88cbf524f3811c06374b8d650fe40c368fdda0ac44c5ec703826e1a0ff8cb",
+      "export_sha256": "376e60c916e4db57c6c19b5188ad165085cb3d9b4352c2d55c15f196f490d0b1"
+    },
+    "RevPebbling/ArcGeometry.lean": {
+      "source_sha256": "e1fa2bb7a6f969e885807bd1bc771ca1817d51b0e6cbc4e0fe1bef4f1473cee3",
+      "export_sha256": "1f89aa180ee5021d3e1e4d71b3dd57e59491165c007a65f8f35f49159d0e54a3"
+    },
+    "RevPebbling/ArcLength.lean": {
+      "source_sha256": "0d3c5642475485036463d8b5468d080d51233fb14db892b6e11312559ec33fd4",
+      "export_sha256": "76251d5ef0bc6085ae1206a17dc3064739ac6019509d0c304d78de65997e77f1"
+    },
+    "RevPebbling/ArcMargin.lean": {
+      "source_sha256": "0588f85b2cfacea1e76ce43fadcd2d6e9c9685aef7f87de57dc49fbb8085a3ba",
+      "export_sha256": "9214f251a6d53e49939dad82c4b501a75b112487f54bfdb26e6aa09c92a4581b"
+    },
+    "RevPebbling/ArcStep.lean": {
+      "source_sha256": "89e75b68469c9e153e9860b9a28e55abbfc2eb60c3c25d60c1c19142b8249e21",
+      "export_sha256": "1212cf7966671a3d219fe517fba045bd00a3f945e97a02b5ecaddf7bd880af2a"
+    },
+    "RevPebbling/Assemble.lean": {
+      "source_sha256": "aca10e20ad8a39236db8ab0c00277a919d78fc68fe3b1991ebf3538b74a354c6",
+      "export_sha256": "575847d497bc50c6e9cded1c1a12b67eac5e833a7beefb9e02c34f41a1139de2"
+    },
+    "RevPebbling/AttainSplit.lean": {
+      "source_sha256": "70de32bf8c96007c556af976d8a10874478830776fb53971fe1e02a858a42dc9",
+      "export_sha256": "69cd8ffdb46195d3bb38ba8e351db6ae58d296329fe56a360c395878f5ed7bec"
+    },
+    "RevPebbling/BalanceIdentity.lean": {
+      "source_sha256": "bde803a5c7126405d307771653c0a699f651e6c11b8521703e884354804b5c76",
+      "export_sha256": "65429c460bdc995abfa0dbe84726c136bb46dd446e8fbe64d169d849d30d439f"
+    },
+    "RevPebbling/BandFromC3.lean": {
+      "source_sha256": "54c43540f8f858555851da752a0429c3e99b3d50a69814cb25fdb8d1bd75c10e",
+      "export_sha256": "c1621ca1b5cafb22972c6a91866cc939a8e25eabc9e45c90074e0730ac80713b"
+    },
+    "RevPebbling/BlockSim.lean": {
+      "source_sha256": "414dacddace88245dc1964eab8a417c16fbb0c9116bf3b5eb74b1228ff1b659b",
+      "export_sha256": "e15ca77b7491f51a5b6466a1b87ae88012121a170c1f67c605257b94dec9c24c"
+    },
+    "RevPebbling/BracketPositive.lean": {
+      "source_sha256": "da7fa5a157dce4ea364d1ef88a6e6aaed78a8cc25be3853a12f144181c069f7b",
+      "export_sha256": "d6b217b031f707fd3b61291a1e348b1a6f0662ddafd3ffa9bc56c4255e1e4ba0"
+    },
+    "RevPebbling/CapAndSelfClosing.lean": {
+      "source_sha256": "bb4cc593fb214a1380c85b64848d63ac9d40944b5bacd7f51fcb7e19cf137c57",
+      "export_sha256": "e93ad30553504a9d814b43cc41e266adfabbfc077708e57a05c5e49c89df8ba4"
+    },
+    "RevPebbling/CompleteCost.lean": {
+      "source_sha256": "7cd96f10dca18d6158eead8cd2fcf83d6d8fb55b4ec4deabcd3574f9eca4af75",
+      "export_sha256": "149bc34d35d665b2a757eb99e9db9ed060f7372e973d431717d922c78e03b39c"
+    },
+    "RevPebbling/CompleteReach.lean": {
+      "source_sha256": "8d3dc0ac5b5506db6369c53a06349e4359c0986de7f58f702015976616558c31",
+      "export_sha256": "8ed434a1318e5f5254ba9963c55d542d85c365194f4a59289252ca89cda4b0ec"
+    },
+    "RevPebbling/CompositionAnchor.lean": {
+      "source_sha256": "040c9eeff6088e4822c17045f7047d8e00e538b240f0344ff651ef13802fcbf9",
+      "export_sha256": "1e77de70699404afa4c2871543395df78b7ab0e75af67089402c2e82437f7f23"
+    },
+    "RevPebbling/CountRecursion.lean": {
+      "source_sha256": "a55f80b113f1bf74166c21ad086f217fcd4786de5ee99c7d46eaeeb0539178ef",
+      "export_sha256": "651acc04d293eb2112770052cdfe12e89d22832c54c8552f42f75c197c4c9bc6"
+    },
+    "RevPebbling/CriticalRoot.lean": {
+      "source_sha256": "e2d0d7998b0a8cd7bffe65eb039a5ef25b5d68af1f8b7db6c7482d71e38f5432",
+      "export_sha256": "9be485c6f0d884ff50d817d8b48e166f5956ac2809583ef1690c2cfd90406819"
+    },
+    "RevPebbling/CriticalRootRat.lean": {
+      "source_sha256": "38e519f9d1693e8e8a40a612cbc45b35176201516969f828e88a94baf011de3e",
+      "export_sha256": "1340fdb2c6cff8f2e7e1159648eefc96edf4266b2f389326afd1d44333e60220"
+    },
+    "RevPebbling/CutAccounting.lean": {
+      "source_sha256": "9b7c802614b3b981576302ff09a1f75a4249534dafca1d028d42ede9c63973f3",
+      "export_sha256": "2b5254bfbfdef2b418b3e52d4460979258a8b21efad698ad3f30a5f7267a5609"
+    },
+    "RevPebbling/CutFull.lean": {
+      "source_sha256": "ebc453db5d0082fceda7996915c76e9db52c1e50b02c8879370ab7777258e801",
+      "export_sha256": "277dc89f00b988c1f6937cbd66758aa9532d3376748bf390633ee976c5c277ba"
+    },
+    "RevPebbling/CutLower.lean": {
+      "source_sha256": "b739a813880f07395a600a1c79db9cdf532c8a04e7b77a8f4f2b0c133618c3c1",
+      "export_sha256": "1dce8d56c176d8b16b2ba984193e4e388ea17013eac055c3518c3e9624f13c94"
+    },
+    "RevPebbling/CutOptimal.lean": {
+      "source_sha256": "ba9481af05c363f07f1f1ad7cabd9a7cba7e8578b48fc996ed5c7b1a04e6fd3c",
+      "export_sha256": "1c52f04453b7e569fdd55e9e9dd07907851808ed9486e454e5fd33f019ce28fc"
+    },
+    "RevPebbling/CutPlays.lean": {
+      "source_sha256": "d37d53edb8e354a3e6b2a009623342a992ff2d5672117c8c4ad7925ce03a29f4",
+      "export_sha256": "999f551c6593a3cb2d7b41f96c46f17e526e23631f2d699f18d76c2e49622a3d"
+    },
+    "RevPebbling/CutSum.lean": {
+      "source_sha256": "01a312b9746fc8148341a49e99ccccfa620daa35bd32105d09b360fbae0b0f47",
+      "export_sha256": "1b2b88d16eda7904fb75b5394706adedb07f7097edffa28a4ccfa1c016c1dc9e"
+    },
+    "RevPebbling/CutTime.lean": {
+      "source_sha256": "e6f2386c1ecbff7d5828220ec9d40aa7063b1e3142300d418f58728b081b53d5",
+      "export_sha256": "de1de3197fc4b82b2133e0eb32f1b5774f916e4a8ca73cf0a838147650981605"
+    },
+    "RevPebbling/CutUpper.lean": {
+      "source_sha256": "0e29f3efc71c6b342ca4f640a5ad72ed2e604db7e1c1f118d58db8d06e18d9c0",
+      "export_sha256": "1c486e090c42e232200600ee227bf876d907ac10efd13ca34543cc3da7ed4f06"
+    },
+    "RevPebbling/CutUpperFix.lean": {
+      "source_sha256": "b1aab41e462a4b4d97378eb3792820b6687f984c41b74daa4e24d874e953cf19",
+      "export_sha256": "3c8b7ff3cf6b50d45d7aaf19188f14dc6947c2844595b9cbf9ff7c43c5861781"
+    },
+    "RevPebbling/CutVocabulary.lean": {
+      "source_sha256": "799b0c878104696ecda1b1d73b27fac5626f42fa5148680bad5561d1d8806770",
+      "export_sha256": "8db6d3894da9dc38855850b6052e3e4b756a9990afddfe95010255c1a0db0ca5"
+    },
+    "RevPebbling/DifferenceMergeProperty.lean": {
+      "source_sha256": "bc65c46cf8135e9fd1898e6176874eaabf0ecbf47720450dbff5aba00a4b4878",
+      "export_sha256": "f4675c99eb3fa611045f757638f2344c35352c349560a271599ced162b4fcb10"
+    },
+    "RevPebbling/Dispersion4731Growth.lean": {
+      "source_sha256": "71906524bafa2c065dd281583698a7941f50d55b1527b100bd36933f66054ce6",
+      "export_sha256": "49899e75e9773d4e98b769ef0b63c6f98efc0f6cbb984bea7646656658c65da0"
+    },
+    "RevPebbling/DispersionBound.lean": {
+      "source_sha256": "12244572e35198d5d550403f2cb5664e9698c3cb0ed43c924887ca15ecdb4c89",
+      "export_sha256": "7710427bd84245dc2f36b49a0dd8348f3652d7b7f66751eefefa44047791f82c"
+    },
+    "RevPebbling/DispersionBound32.lean": {
+      "source_sha256": "432ccb527df7f4c06263d2ae5fd1e5f3a008bc677fee7814fade06973e06de63",
+      "export_sha256": "83f84a54ee36f2d146f717c4831fbe4bf73600223ba72a34968bb8b5628799f3"
+    },
+    "RevPebbling/DispersionBound4731.lean": {
+      "source_sha256": "f5a9f64a30498b5d6e97fdff18c3d0b3746d21b6452149ab649d0eccd1810b49",
+      "export_sha256": "7f9794d7b8048d2c33bbfda37063d429aa9cee0561aa8984002b186741663074"
+    },
+    "RevPebbling/DispersionGrowth.lean": {
+      "source_sha256": "8dd94eb2f5abcd332644859a55822e875205ee2cfbd70879be928f434c1a55bf",
+      "export_sha256": "60ecdcaa87b1de5f9466c7ef136e837e8f616bf36d436e6418a57a845d3c3620"
+    },
+    "RevPebbling/DispersionReal.lean": {
+      "source_sha256": "cfbee95beb5c3e99068908cfc0161438a6dee2fdf879dd8240ee0af89a46eada",
+      "export_sha256": "acef635050be84998ca243cf4722bf5b0c9cb65c625f39bf2e0ab827c96f4c10"
+    },
+    "RevPebbling/DispersionRealGrowth.lean": {
+      "source_sha256": "358a3f6b4c3acef0ae875d3a8b227cb528aa9e12c81a8c43b595cfbd1e12ffd6",
+      "export_sha256": "68eeaed1710e6e0a8e8cc6f1a33ef1c7ad33dba516b7ce7cc775e1a651c8cf3d"
+    },
+    "RevPebbling/DoublingLower.lean": {
+      "source_sha256": "c1bae07eed7e6c7d29cec011021a358018297ccae4fda8ab15983d56fdb6b1e6",
+      "export_sha256": "0188abfa2a650e08ee9711051bcde93f56196738b58cfa0b3665b86328eae372"
+    },
+    "RevPebbling/Final.lean": {
+      "source_sha256": "528cd80ab0925329287a4426bdc0839b3e2aeaeb708264c66ff2f54a19ec9f57",
+      "export_sha256": "da9ea546c06f2a9da8d1d1b603d83365ec5ca7598d15c5242a87142dee2dae89"
+    },
+    "RevPebbling/FloorAbsorb.lean": {
+      "source_sha256": "d80eae89b31ac21464b4119a3c7cd16d20c18ce2cc07908b82d6455a9333d823",
+      "export_sha256": "9ccab40d561088ccf5f8f5201ae44c9349a565c1efd65dc47d813ac7c6ee3b83"
+    },
+    "RevPebbling/FullWindow.lean": {
+      "source_sha256": "7609fec87b57e9fd45efffcf8e8427d0073a6f347e7826b9a71d4c612dd4c503",
+      "export_sha256": "1d628f5322f1d7bd4d808fec35affda92c8875c16458f4a9c6c3fb10fe1b0796"
+    },
+    "RevPebbling/GameCompleteCost.lean": {
+      "source_sha256": "0d0611492f10c5c94865b6bce1a92dc3ad638ca59a78e1439f3f471aa4b9d76e",
+      "export_sha256": "0a497ed2e44f48a1844fad57ee475e6f86c123c8716f4d96379c2bfbd946d2e1"
+    },
+    "RevPebbling/GameCost.lean": {
+      "source_sha256": "eb1a6bcd4650705b909551566c3baab5396efaf38ce3c860be81baa87edd962b",
+      "export_sha256": "9c33c86108566f897d65a4b7e5ec9513715530e3bd7b17dc261afdf0a90a09de"
+    },
+    "RevPebbling/GameDecomposition.lean": {
+      "source_sha256": "d8954a9e898a7a97f79e9fb477536530846a98e08c9b7b0f14fe1a3826fad9c5",
+      "export_sha256": "1116414f1a19bff3493416f99e600562bb12ae938183e0e2bd1c6fed157400b9"
+    },
+    "RevPebbling/GameGap.lean": {
+      "source_sha256": "faa33e7d42fe363b66193cd916b3d18c0e4d2e79dac07b5af3b4b797e7c5beff",
+      "export_sha256": "4de8d3bb2a8b77cd63e53f41bb3956afd92a3ec05658c491f3db0c47535618c2"
+    },
+    "RevPebbling/GameKnill.lean": {
+      "source_sha256": "980f63584bf06623b3a113321c59588d54d7d79e77d6e033bb76567ccf3da7f5",
+      "export_sha256": "d3f3c23d838c7f92de41e526321395395c001f63288a4e5aedc74df7ca803a81"
+    },
+    "RevPebbling/GameLinearLower.lean": {
+      "source_sha256": "717a1a7aa82362e8fa2c352bb7a97ad8ade0e21f44e7a7dd00014d745842e003",
+      "export_sha256": "1f95fa44afcbe893dfd3bfdbcfd91819fa2de6a70abdce2e88fee506929bca92"
+    },
+    "RevPebbling/GameReach.lean": {
+      "source_sha256": "cdc981f364617777dd1ebe8555dfdb7643fa0972e6297a994ec7dbeeb761afd9",
+      "export_sha256": "31109f1ddf47612ac11ec5e4a31111c04c2958ba5b8e5996fe9a79ed3fa3cb05"
+    },
+    "RevPebbling/GameStructure.lean": {
+      "source_sha256": "086a1490fa4241d4506d9a17ff735c2c54ab6e8ca86135a34670cfcec8a08c02",
+      "export_sha256": "02bbb9067b25546022b25cac016bc3d5b3385be27ea2c90ce724e410394f7033"
+    },
+    "RevPebbling/GrowthCertified.lean": {
+      "source_sha256": "b70914c7d8ed0b84102e46cbc0789cf86e208780f2c5c8d3bb8022d31e1504c6",
+      "export_sha256": "18d99daa931ea46564bf9e369da3d042da6d790e203fde26a9e853dfca5092b1"
+    },
+    "RevPebbling/GrowthClosedForm.lean": {
+      "source_sha256": "9e411c49017a9db6907865d7520fde394c34fe2ec99a20e57299ead54d5d62ee",
+      "export_sha256": "e9e6faf62243c8784f5fc197f20f0374cdb42f94bde56b98a566682ce8ac3197"
+    },
+    "RevPebbling/GrowthLower.lean": {
+      "source_sha256": "15332a5a8e23d4dcbb72557042b898a66d59e9821f3a33dfefe603f48b09e797",
+      "export_sha256": "56854fb321b2e25c737e90bb5b6f56b9debd7ffe2031a333c901019a877d81a6"
+    },
+    "RevPebbling/GrowthRate.lean": {
+      "source_sha256": "4e63c74cec74165853845a2afca25e6a076902aa79b1fcbf0c15f2337afd0988",
+      "export_sha256": "d4e6b27594235916e5734a9ccdfc95074fc1528ea27173787926583e855f495e"
+    },
+    "RevPebbling/HalfReach.lean": {
+      "source_sha256": "f20f164dcd5be9b2df3b0c54169eb9e499394623b7c9207debbca7610a022f27",
+      "export_sha256": "d3fae3bdb9f783ffc72ec0ecc84d81adcf8b723a009fb2fce37f84075ed4d55c"
+    },
+    "RevPebbling/HalfReachBridge.lean": {
+      "source_sha256": "a4a3bc665202eb45a461c567ae7cabf40e43f144c9e4f782747918caa539ac4c",
+      "export_sha256": "b51b249316044129fa699a45ac596465cfad786064ffc5760e0f0e10568d136c"
+    },
+    "RevPebbling/HalfReachDispersion.lean": {
+      "source_sha256": "e99379e7633414184f5e88cdda6fbf4e535c73432a6096e39caaea64a99f51b8",
+      "export_sha256": "30daba23dfc64f9bc22802fdd448dce0b813521b462e6f1356a9d6c652e8c3f3"
+    },
+    "RevPebbling/HalfReachMerge.lean": {
+      "source_sha256": "00156afaca2562c6be006582944bbac28737022dc5251fd201ad2f2b0e2a29a1",
+      "export_sha256": "1a752ede2067b038e4725b7a6a338b2ed0587dba9f716f01aea3341324d5dc20"
+    },
+    "RevPebbling/HalfReachQuantile.lean": {
+      "source_sha256": "a3ae2b685a2b2dbca2cff5b0add101c9354d33f74842f4890aa84bcab42e8581",
+      "export_sha256": "c32f0f39c3d48de20f188a24ae8ec06f273b763c18a8f0eea778558494ee82e9"
+    },
+    "RevPebbling/HalfReachRecurrence.lean": {
+      "source_sha256": "e5358a919d740efd141ad2517c17e20161c96cd99a18d42c4478cd15addb5dd7",
+      "export_sha256": "1530aa8a545349e4d806901dc0cc18d5d50827c4a69cf743adb2afae3fbc9eab"
+    },
+    "RevPebbling/HpkResolved.lean": {
+      "source_sha256": "83ac206c2061c6fbe321cfed135bdcaacc78ab36f59900c59e3762bb65697dba",
+      "export_sha256": "2e4de602a9709385e80c95cb83b5371faf52aa90f67aee0b70147314d5f2840f"
+    },
+    "RevPebbling/IntRoot.lean": {
+      "source_sha256": "6dd97e030230881a4dd1302b0ca79f80a4863da713e1b560a4035ef7d57c0d6d",
+      "export_sha256": "1caa3db006c33aa482dbca6c1a821e85fa740c6141419d0aceaa83c95c81b927"
+    },
+    "RevPebbling/KappaAttainment.lean": {
+      "source_sha256": "ffaebc51f08906873a40d60b12d05398226535e42b86140cd446230ec53e9f82",
+      "export_sha256": "855b9fabaf40ca36cabb9bd3196704f17e9fb866e7d2893f22a7ea6c8d0cbc36"
+    },
+    "RevPebbling/KappaEnclosure.lean": {
+      "source_sha256": "cb788bb99439b06f9377439d7529cbbfa38fcde6ec9a1888cd72a768e378b1ef",
+      "export_sha256": "0497b1a020b0fb3fc38055076e9c9ae24bf63fdbfc89a0cdb7c9d04d4eb1137e"
+    },
+    "RevPebbling/KappaLowerRat.lean": {
+      "source_sha256": "057ac4a3e5ff48bd0a4614263e1afe8b7a2283d3424bb441be124881e21d8927",
+      "export_sha256": "adaf347f2b5cf0ebab0260c09f565039f6414896d71d2d3c672ff78fb39a9067"
+    },
+    "RevPebbling/KappaLtHalf.lean": {
+      "source_sha256": "230b18245c7922bf06769d24dccf7ca18ea1808f1128a227dfa816cb85887170",
+      "export_sha256": "c586daea622482de3dd5d61772074c4b1852bad9d57c498911f3af543dca524d"
+    },
+    "RevPebbling/KnillObs.lean": {
+      "source_sha256": "561e280c41c9995298119896f7134331762bfebc69b0d584886a8332c7ca1cad",
+      "export_sha256": "14bb1dece4c495dd80dcecb775ba4d4c2f030c13e73932c4f23706b7025c1276"
+    },
+    "RevPebbling/KnillRecursion.lean": {
+      "source_sha256": "552bc5bdeaf8628a2461ad8aa738ad6bbe095fa8f9a24eba9fd23e700c25faff",
+      "export_sha256": "c965fe1e25ab5f30717b85788b17e39063f0b7e2024f483e636a7b7947b268c4"
+    },
+    "RevPebbling/KnillUnique.lean": {
+      "source_sha256": "6a468f83ef019ab1f00ac482d35e3421bee209da8a4f2dadf6a071f292eeec81",
+      "export_sha256": "23982700c9918bc7435c8c36a3cd066df992f5b54d5511be98898055ff114404"
+    },
+    "RevPebbling/LiftAbove.lean": {
+      "source_sha256": "f432e216423255d9c5f509bdbe0d5619eabefd45a9303b7d975fbbbe5a936a9e",
+      "export_sha256": "3ef8cd6610c660a3b198ca9a70e2e41880b103167de3bbc1a6a03c98221484ff"
+    },
+    "RevPebbling/LowerSuffixPeak.lean": {
+      "source_sha256": "40476bdf32585b493790eee947817c0cf0de7ca6d8e417767f84ae0697ee3b56",
+      "export_sha256": "23c60c7b69e910de619372d2ac4dfcf74a4ad73162444d8dfb3ea9124ac78a77"
+    },
+    "RevPebbling/MarginAnchors.lean": {
+      "source_sha256": "d78548423bc7cb48acb7a3d6743713efea44c7bf46730680e0928b68ecff72f9",
+      "export_sha256": "87af1e3dfbb9abfb5ca9256791c54ff38cd9b52bdc80231eea6453e1f06e3611"
+    },
+    "RevPebbling/MarginStep5.lean": {
+      "source_sha256": "2d060f7b1495d4c2b4dbd41a23d1217fff02647b8a0db28daaa68fb547e1e707",
+      "export_sha256": "d2b79aa1c6e396247598cdf732dd8de3fce8d10d4cf433abbff8d82dab580bfa"
+    },
+    "RevPebbling/MarginTransfer.lean": {
+      "source_sha256": "c98ff988fa01856c311f882108c003686acae367ec9d258154221d322dfd0851",
+      "export_sha256": "8ab5825a6031695f4e83f276af9a1bf8103fa2b08305572b55f128906f83b49f"
+    },
+    "RevPebbling/MergeFixUnique.lean": {
+      "source_sha256": "bc0f929fcac5e5a149b6820944839d58b98afb4668b54c1af8787a74e390c3f0",
+      "export_sha256": "a1908017c7347b9a29afb87e08b044ac2ea53d3e709218c408f5dc0a5398476a"
+    },
+    "RevPebbling/MinimaxDuality.lean": {
+      "source_sha256": "567264becafd13f421732b2b0f77f35e6c3afd2fa44524c839f31a010791186e",
+      "export_sha256": "18b41c88565c2da536280da95453ba93f39ce172cdfe2882fcb4ba9ffb939487"
+    },
+    "RevPebbling/OptimalNormal.lean": {
+      "source_sha256": "4920dea54c24fc117f7c0f72c911311901cf2bd006f6518c5056e183c578873d",
+      "export_sha256": "e8f9fc77c703ca5929610e03bc7a1ae65b6548eb11fffa18eb38b3379bd95469"
+    },
+    "RevPebbling/PeakRestriction.lean": {
+      "source_sha256": "ff1af3c9159cfc8d55ce6aea7614afc9232d92ecb8353bc0d04324922499a872",
+      "export_sha256": "8fa2ecf34727a0629e5fff7ee0e533917e6ab5ca66d3ec73a809f399920f401e"
+    },
+    "RevPebbling/PebblingFoundations.lean": {
+      "source_sha256": "71b64a285bf9a297af9ee754d65d3a23150b9a96e83349337cd27d8a3f718fe1",
+      "export_sha256": "3fce329890af74ccb8b356fbbd962584b8892b5dd9af379072061dc5cf1d7d83"
+    },
+    "RevPebbling/PebblingGame.lean": {
+      "source_sha256": "559aa960515425e4ab3e645d2ee9eeb4a720311f1fe9bf5841a77eb7737a18db",
+      "export_sha256": "e3a1cf2d8dea3e83ef267818e3d6c2abca6b3cba7582d88d03a557576c9ebaf7"
+    },
+    "RevPebbling/PebblingTheory.lean": {
+      "source_sha256": "1aef47f35d60bfb51f8237cc597cb13b163cf99e3acc4c830bb945d6afbe4718",
+      "export_sha256": "3e89b03c6853ff921e92589eb12311e82bcff9f1e77b2b8c3a7578249f79e8cc"
+    },
+    "RevPebbling/RLECertify.lean": {
+      "source_sha256": "9574ef88ababec6c7a13e0700afe1969117eeabe3e264f81a93d26d208799ea2",
+      "export_sha256": "a6ea44cd02b9ded288d3561bde5b0c40fc27832ba7262d1a034cb1581df73079"
+    },
+    "RevPebbling/RLEFix.lean": {
+      "source_sha256": "7c426cfb6d0dec633bdb4e463081ef174eb70ff3b650579a2bd1119d08f84f5b",
+      "export_sha256": "bc37be05a8b40a24f8b30e1e62c42fa3a5ae3151c874b44687a1e57a39f8679b"
+    },
+    "RevPebbling/RLEPebble.lean": {
+      "source_sha256": "d2c19e83dc1e8fc4be15935a62e8f6ac7762900705aedaeac86acc286e1ac54b",
+      "export_sha256": "07eede5c3eb0f9be4f7c9689cb3e88d0e26253e6ab1ea5ab9a73188dca7abfb0"
+    },
+    "RevPebbling/RampProfile.lean": {
+      "source_sha256": "1c27726dca7065e169ed695d9c75ce2dd129f0c6f6bc061aeffe5714ffcf7869",
+      "export_sha256": "211993f4b04977df02f3e14e44efa50a0be39b4b5ead4acfcac8576542f29806"
+    },
+    "RevPebbling/RateTransfer.lean": {
+      "source_sha256": "17afe1123dea5728f435e28926088b3b4febe885a154fcb1270ad25bb43afdd1",
+      "export_sha256": "6f257bdc6f66fe34aa08682247cceddb5125c365a6a907ac7bfe80e752671a31"
+    },
+    "RevPebbling/RateTransferLow.lean": {
+      "source_sha256": "b5ddc3afe3fdafbfa56bbfcef01c0bb67c628fb99f1fe4986bbd156858e914e5",
+      "export_sha256": "bde30127b71d9e3ec14379ca7a9fe496c703f076188a84e59acfa25ba1966ff2"
+    },
+    "RevPebbling/RationalData.lean": {
+      "source_sha256": "17f23e0f562a571984ca30860ccdb598036204d66c45b7de91ad33643da298a6",
+      "export_sha256": "1478831ce899b33807d720493c5b52c19f6cacd38e64947d0fedd357d3bc6bef"
+    },
+    "RevPebbling/ReachLimit.lean": {
+      "source_sha256": "a715900c598e2d351f3d0cc699a50912c22e71b1c9e5c617f7f20bf50051cd32",
+      "export_sha256": "062096499b37fbbd924704d3c37f0ab7fa8d05447e46be5b03b2f6272ba5b2fb"
+    },
+    "RevPebbling/Readout.lean": {
+      "source_sha256": "b5339ed6a9c5c2751ff10c26becd920db69f4a96c331a2a0124be540fe5d4255",
+      "export_sha256": "5be435aacfd7272a7723acdfa020f9437a53c4049fc898ddaebdd58b75ab25f7"
+    },
+    "RevPebbling/ReadoutBridge.lean": {
+      "source_sha256": "4e67caabb1b4ba96e149341d66923292494d4f255f2f1b6ae238746c14eb2d53",
+      "export_sha256": "5bc42fbef28a05545e9f4265093f3d73298d2477c61010bf37a417d906115fe8"
+    },
+    "RevPebbling/Regions.lean": {
+      "source_sha256": "9f720e70e93fc4b22d6d86877afc49db58eb716ceed8d824b53620cee99cf098",
+      "export_sha256": "b4ca565ed36c076f8919c25e8f3a295a83daf4f30f4ebc97375e5495236e0b59"
+    },
+    "RevPebbling/RowExact.lean": {
+      "source_sha256": "05cc7997b5688d1274a136007ab09fcd46cdacb307299bf02f4af27ef669979c",
+      "export_sha256": "f818c62997ad9d6003a656d4bfcc3e6c007604fea38abdaddf5e9be75d34577c"
+    },
+    "RevPebbling/RowMax.lean": {
+      "source_sha256": "9d0e728b354789efdda307be8aabf8526e6029519c2faaf09337e9de2c1d19b4",
+      "export_sha256": "9b052192cd234c929e65c18eaefe23d09b05f51c6c051b81ac4753dc803ed3a1"
+    },
+    "RevPebbling/Sandwich.lean": {
+      "source_sha256": "3944694f7badafa0d456ea92b038dc071d5158293813b14c771fd19575ae4c57",
+      "export_sha256": "64a150484c9b3cf4ceab2c45ade87abcbb040776242e42e752c13ff7ece3a39c"
+    },
+    "RevPebbling/SeamBand.lean": {
+      "source_sha256": "a6e87d4f6fa4bc5b32d743504b708fc713c40f36c7435d35472101032c631c93",
+      "export_sha256": "2c59de3a2c0b70e2a22631354dd2aa51004aa410fc8788d8a0d17357cc9450e5"
+    },
+    "RevPebbling/Shape.lean": {
+      "source_sha256": "cd0093d7e68ac04e5a8e05cd125171947032c56846bd3d6a60b2a0036ac62b8d",
+      "export_sha256": "7c0880cc05e7e3bf0a20d238d43939b237448a7a874ea244c378635fec6b79bb"
+    },
+    "RevPebbling/Subsolution.lean": {
+      "source_sha256": "0ce447b3b1353d5a2b80fa8ebb30a342b8d4c4c114ef6a6114eb502b8f161d9d",
+      "export_sha256": "c2f3d510792531b8502393793bd6078b53a81e747d3646af97020a3806edc885"
+    },
+    "RevPebbling/TwoD.lean": {
+      "source_sha256": "3d3120dec58b3752ad427931c337a136a1160e00b10b0841575bcd57f4017f3f",
+      "export_sha256": "a6cff7dff10e9d2ee336eb645e936f0b6fd659a3d07dca2c2327d32afcdf7662"
+    },
+    "RevPebbling/Unconditional.lean": {
+      "source_sha256": "f43bba955448614a302dc832a7c1db6c6090b01058b5731fc92f081af6669d6b",
+      "export_sha256": "911202a259a3e73729a2c501842550f90ffd34d9b0af4e0a33e421a3e70d9fc4"
+    },
+    "RevPebbling/UpperPeak.lean": {
+      "source_sha256": "37591d6656c8c53d6472f923e47a05d283b075e6f49790207714f1c42b57c760",
+      "export_sha256": "d9a3d6362d0324b3afa72f11f812d3774a1094c6f8f84c6c0e7b466a0e5f471c"
+    },
+    "RevPebbling/UpperPersist.lean": {
+      "source_sha256": "855b4864a05aecc37e945357e8418aab9fee6a31614725376212e7629d226a90",
+      "export_sha256": "f21abdc21a5143b167533a05d73d7752b4e2f0ae0b87cf254ef675a22529d561"
+    }
+  }
+}
