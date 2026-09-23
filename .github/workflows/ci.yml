@@ -1,0 +1,58 @@
+name: CI
+
+# Re-runs the reproduction recipe from README.md ("Reproduce") on a clean
+# machine:
+#   lake exe cache get      (done by lean-action, use-mathlib-cache: true)
+#   lake build              (done by lean-action)
+#   python3 verify.py       (SHA256SUMS check, `lake build` no-op, Audit.lean
+#                            statement checks, the seven `#print axioms`
+#                            reports must be within propext / Classical.choice
+#                            / Quot.sound; writes verification-result.json)
+# and finally checks that the fresh verification-result.json agrees with the
+# recorded verification/v1.0.0.json.
+#
+# Toolchain is pinned by `lean-toolchain` (leanprover/lean4:v4.31.0) and the
+# dependency revisions by `lake-manifest.json`; nothing here runs `lake update`.
+# The computational certificates (native_decide) can take tens of minutes.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: lake exe cache get + lake build
+        uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: true
+          test: false
+
+      - name: verify.py (checksums, statements, axiom audit)
+        run: python3 verify.py
+
+      - name: Fresh verification result must match the recorded v1.0.0 result
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          fresh = json.load(open("verification-result.json"))
+          recorded = json.load(open("verification/v1.0.0.json"))
+          if fresh != recorded:
+              print("verification-result.json differs from verification/v1.0.0.json")
+              print(json.dumps(fresh, indent=2, sort_keys=True))
+              print(json.dumps(recorded, indent=2, sort_keys=True))
+              sys.exit(1)
+          print("OK: verification result matches verification/v1.0.0.json")
+          PY
